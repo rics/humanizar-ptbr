@@ -1,0 +1,43 @@
+humanizar-ptbr
+Copyright 2026 Ricardo Silva
+
+Este projeto contém trabalho derivado de:
+
+- "humanizar" (fabricioctelles/skills), https://github.com/fabricioctelles/skills
+  Licenciado sob Apache License 2.0. Autor: Fabrício Telles (https://ft.ia.br).
+  Partes adaptadas e modificadas: proteções factuais, triagem, perfis de voz,
+  guarda de falso positivo, padrões exclusivos do PT-BR, perfis de consumo rápido,
+  casos de teste. Os exemplos foram reescritos e a integração com avaliador
+  externo, o contrato YAML e as métricas quantitativas foram removidos.
+
+- "humanizer-pt-br" (mackswendhell/humanizer-pt-br),
+  https://github.com/mackswendhell/humanizer-pt-br
+  Licenciado sob MIT License. Copyright (c) 2026 mackswendhell.
+  Partes adaptadas: catálogo de padrões e exemplos, ganchos dramáticos,
+  checklist. Os exemplos foram reescritos para não conter dados inventados.
+
+  Texto da licença MIT do trabalho original:
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in
+    all copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
+
+Ideias também inspiradas (sem cópia de texto) em:
+- Jeeeff/pt-br-humanizer, https://github.com/Jeeeff/pt-br-humanizer
+- majinmagros/magros.ai-skills (skill humanizar-texto),
+  https://github.com/majinmagros/magros.ai-skills
+- Wikipedia: Signs of AI writing (WikiProject AI Cleanup)

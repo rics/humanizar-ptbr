@@ -31,7 +31,7 @@ Esta skill parte do contrário:
 
 ## Instalação
 
-**Claude (app e web).** Baixe o `humanizar-ptbr.skill` da [página de releases](../../releases) (ou compacte a pasta deste repositório em `.zip`) e envie na área de Skills das configurações. A disponibilidade depende do seu plano e das configurações da sua organização.
+**Claude (app e web).** Baixe o arquivo [`humanizar-ptbr.skill`](humanizar-ptbr.skill?raw=1) deste repositório e envie na área de Skills das configurações. A disponibilidade depende do seu plano e das configurações da sua organização.
 
 **Claude Code.**
 
